@@ -108,66 +108,7 @@ A mobile application designed to simplify kitchen-related management and everyda
 
 </div>
 
-
-
-------------------------------------------------
-
-## 📊 GitHub Overview
-
-<div align="center">
-
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Aammaann-S&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&rank_icon=github" />
-
-  <img width="49%" src="https://streak-stats.demolab.com?user=Aammaann-S&theme=tokyonight&hide_border=true" />
-
-  <br/>
-
-  <img width="45%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Aammaann-S&layout=donut&theme=tokyonight&hide_border=true&langs_count=6" />
-
-</div>
-
-------------------------------------------------
-## 📈 Contribution Activity
-
-<div align="center">
-
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Aammaann-S&theme=tokyo-night&hide_border=true&area=true" />
-
-</div>
-
-------------------------------------------------
-
-## 📊 GitHub Statistics
-
-<div align="center">
-
-![](https://github-readme-stats.vercel.app/api?username=Aammaann-S&show_icons=true&theme=transparent&hide_border=true)
-
-![](https://streak-stats.demolab.com?user=Aammaann-S&theme=transparent&hide_border=true)
-
-</div>
-
-------------------------------------------------
-
-## 🏆 GitHub Achievements
-
-<div align="center">
-
-![](https://github-profile-trophy.vercel.app/?username=Aammaann-S&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&column=4)
-
-</div>
-
-## 📈 Contribution Graph
-
-<div align="center">
-
-![](https://github-readme-activity-graph.vercel.app/graph?username=Aammaann-S&theme=tokyo-night&hide_border=true&area=true)
-
-</div>
-
-------------------------------------------------
-
-
+---
 
 ## 🌐 Connect With Me
 
