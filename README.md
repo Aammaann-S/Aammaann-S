@@ -81,4 +81,56 @@ A data-driven framework leveraging Machine Learning and NLP to identify construc
 - Developed an ML-based risk classification engine.
 - Exploring RAG-based compliance auditing using occupational safety standards.
 
-**
+**Technologies:** Python, Scikit-learn, DistilBERT, NLP, RAG, Vector Databases.
+
+### 🏥 MediSync+
+A healthcare-oriented application designed to improve medical information management and accessibility.
+
+**Technologies:** Flutter, Node.js, MongoDB.
+
+### 🍳 KitchenEase
+A mobile application designed to simplify kitchen-related management and everyday workflows.
+
+**Technologies:** Flutter, Firebase.
+
+### 📊 Attendance Management System
+A web-based application for managing and tracking attendance using a full-stack architecture.
+
+**Technologies:** MongoDB, Express.js, React.js, Node.js.
+
+### 🩸 Blood Bank Management System
+A management application designed to streamline blood bank operations and information management.
+
+**Technologies:** Angular, Spring Boot, MEAN Stack.
+
+---
+
+## 📈 GitHub Stats
+
+<div align="center">
+
+![](https://github-readme-stats.vercel.app/api?username=Aammaann-S&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true)
+
+![](https://github-readme-streak-stats.herokuapp.com/?user=Aammaann-S&theme=tokyonight&hide_border=true)
+
+![](https://github-readme-stats.vercel.app/api/top-langs/?username=Aammaann-S&theme=tokyonight&hide_border=true&layout=compact)
+
+</div>
+
+---
+
+## 🌐 Connect With Me
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](YOUR_LINKEDIN_URL)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Aammaann-S)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-000000?style=for-the-badge&logo=vercel&logoColor=white)](YOUR_PORTFOLIO_URL)
+
+---
+
+<div align="center">
+
+### 💡 "Build. Break. Learn. Improve. Repeat."
+
+⭐ Thanks for visiting my profile!
+
+</div>
