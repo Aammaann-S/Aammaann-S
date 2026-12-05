@@ -2,7 +2,7 @@
 
 ### 💻 Software Engineer | Full Stack Developer | AI & Technology Enthusiast
 
-I'm a Software Engineer passionate about building scalable, efficient, and user-centric applications. Currently pursuing my **M.E. in Computer Science and Engineering at Manipal Academy of Higher Education (MAHE)**, I'm continuously expanding my knowledge of Software Engineering, Full Stack Development, Artificial Intelligence, and Cloud Technologies.
+I'm a Software Engineer passionate about building scalable, efficient, and user-centric applications. Currently pursuing my **M.E. in Computer Science and Engineering at Manipal Academy of Higher Education (MAHE)**, I'm continuously expanding my knowledge of Software Engineering, Full Stack Development, Artificial Intelligence Technologies.
 
 My interests lie in developing practical software solutions, designing robust backend systems, and exploring how AI can make applications smarter and more useful.
 
