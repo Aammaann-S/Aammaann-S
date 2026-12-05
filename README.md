@@ -74,14 +74,15 @@ I'm particularly interested in **AI Engineering, Retrieval-Augmented Generation 
 
 ## 🚀 Featured Projects
 
-### 🏗️ Construction Safety Risk Assessment & Accident Prevention
-A data-driven framework leveraging Machine Learning and NLP to identify construction accident risks and predict incident severity.
+### ⏳ LucidTime – Personal Productivity & Time Management Platform
+An ongoing software development project focused on building a productivity platform designed to help users manage their time, organize activities, and improve their daily workflows.
 
-- Processed and analyzed OSHA construction incident reports.
-- Developed an ML-based risk classification engine.
-- Exploring RAG-based compliance auditing using occupational safety standards.
+- 🚧 Currently under active development.
+- 🎯 Focusing on building a structured, user-centric platform.
+- ⚙️ Developing the application incrementally, with emphasis on maintainability, scalability, and user experience.
+- 🔄 Following a structured development cycle with iterative feature implementation and improvements.
 
-**Technologies:** Python, Scikit-learn, DistilBERT, NLP, RAG, Vector Databases.
+**Status:** In Progress 🚧
 
 ### 🏥 MediSync+
 A healthcare-oriented application designed to improve medical information management and accessibility.
@@ -92,16 +93,6 @@ A healthcare-oriented application designed to improve medical information manage
 A mobile application designed to simplify kitchen-related management and everyday workflows.
 
 **Technologies:** Flutter, Firebase.
-
-### 📊 Attendance Management System
-A web-based application for managing and tracking attendance using a full-stack architecture.
-
-**Technologies:** MongoDB, Express.js, React.js, Node.js.
-
-### 🩸 Blood Bank Management System
-A management application designed to streamline blood bank operations and information management.
-
-**Technologies:** Angular, Spring Boot, MEAN Stack.
 
 ---
 
